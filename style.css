@@ -128,6 +128,39 @@ section{
     color: #d4d4d4;
 }
 
+.contact-links{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.6rem;
+    margin-top: 3rem;
+}
+
+.contact-links a{
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.4rem 2rem;
+    border: 1px solid rgba(183, 75, 75, 0.55);
+    border-radius: 1rem;
+    background: rgba(255, 255, 255, 0.03);
+    color: #d4d4d4;
+    font-size: 1.6rem;
+    transition: 0.3s ease;
+}
+
+.contact-links a i{
+    color: #b74b4b;
+    font-size: 2rem;
+}
+
+.contact-links a:hover{
+    transform: translateY(-3px);
+    border-color: #b74b4b;
+    background: rgba(183, 75, 75, 0.12);
+    color: white;
+}
+
 .home .home-content h1{
     font-size: 6rem;
     font-weight: 700;
