@@ -107,6 +107,27 @@ section{
         transparent;
 }
 
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    scroll-margin-top: 9rem;
+}
+
+.contact h2{
+    font-size: clamp(3.2rem, 6vw, 5rem);
+    margin-bottom: 1.6rem;
+}
+
+.contact p{
+    max-width: 60rem;
+    font-size: 1.7rem;
+    line-height: 1.8;
+    color: #d4d4d4;
+}
+
 .home .home-content h1{
     font-size: 6rem;
     font-weight: 700;
